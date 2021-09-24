@@ -3,11 +3,11 @@
 |捐助者|金额|
 |----|----|
 |*榆|￥18.88|
-|阿*n 「[wensley](https://github.com/wensley)」|￥6|
+|阿*n （[wensley](https://github.com/wensley)）|￥6|
 |*者|￥30|
 |*可|￥8|
 |**军|￥5|
-|L*n 「[lcinhk](https://github.com/lcinhk)」|￥3.34|
+|L*n （[lcinhk](https://github.com/lcinhk)）|￥3.34|
 |WangHuRui|￥5|
 |*榆|￥5+￥5|
 |*2|￥5|
