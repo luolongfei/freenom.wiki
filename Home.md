@@ -1,1 +1,1 @@
-Welcome to the next-freenom wiki!
+Welcome to the freenom wiki!
