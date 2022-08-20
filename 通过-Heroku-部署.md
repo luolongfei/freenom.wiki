@@ -6,7 +6,7 @@
 
 2、一键部署
 
-右击，在新标签页打开链接 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) ，然后根据页面里的提示填写配置项，注意自定义 FF_TOKEN 的值并记下来，后续配置任务调用的时候会用到，部署成功后，点击 View，你会来到如下页面
+右击在新标签页打开链接 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) ，然后根据页面里的提示填写配置项，注意自定义 FF_TOKEN 的值并记下来，后续配置任务调用的时候会用到，部署成功后，点击 View，你会来到如下页面
 
 ![heroku02.png](https://s3.bmp.ovh/imgs/2022/08/20/c0a80e253ede7edd.png)
 
@@ -16,7 +16,7 @@
 
 3、注册一个 uptimerobot 账户，用于任务触发
 
-右击 [https://uptimerobot.com](https://uptimerobot.com/) ，前往 uptimerobot 注册一个账户，并登录。接着在主控台点击 **Add New Monitor** 添加新的监控任务，如何填写各项配置请参考下图，注意将 URL 地址替换成你上一步复制的地址
+右击在新标签页打开链接 [https://uptimerobot.com](https://uptimerobot.com/) ，前往 uptimerobot 注册一个账户，并登录。接着在主控台点击 **Add New Monitor** 添加新的监控任务，如何填写各项配置请参考下图，注意将 URL 地址替换成你上一步复制的地址
 
 ![heroku03.png](https://s3.bmp.ovh/imgs/2022/08/20/0db00946caee3fa7.png)
 
