@@ -6,7 +6,7 @@
 
 2、一键部署
 
-右击在新标签页打开链接 [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=docker&name=freenom&ports=80;http;/&env=env[FF_TOKEN]=20190214&image=docker.io/luolongfei/freenom:koyeb) ，然后根据页面里的提示填写配置项，注意自定义 FF_TOKEN 的值并记下来，后续配置任务调用的时候会用到，部署成功后，点击 View
+右击在新标签页打开链接 [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=docker&name=freenom&ports=80;http;/&env[FF_TOKEN]=20190214&env[SHOW_SERVER_INFO]=1&env[MOSAIC_SENSITIVE_INFO]=1&image=docker.io/luolongfei/freenom:koyeb) ，然后根据页面里的提示填写配置项，注意自定义 FF_TOKEN 的值并记下来，后续配置任务调用的时候会用到，部署成功后，点击 View
 
 ![heroku02.png](https://s3.bmp.ovh/imgs/2022/08/20/c0a80e253ede7edd.png)
 
