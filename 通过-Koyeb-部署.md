@@ -10,44 +10,45 @@
 
 [![koyeb01.png](https://s1.ax1x.com/2022/08/28/vWHI4f.png)](https://s1.ax1x.com/2022/08/28/vWHI4f.png)
 
-点击`Environment variables`，编辑环境变量。此处我只列举了几个常见的环境变量，更多变量参考
+点击`Environment variables`，编辑环境变量。此处我只列举了几个常见的环境变量，更多变量参考 [.env.example](https://github.com/luolongfei/freenom/blob/main/.env.example) 文件。不需要的变量可以点后面的垃圾桶删除，需要更多其它变量可以点下方的`Add environment variable`添加。注意自定义 FF_TOKEN 的值并记下来，后续用于管理画面鉴权。
 
+[![koyeb02.png](https://s1.ax1x.com/2022/08/29/vWzJCn.png)](https://s1.ax1x.com/2022/08/29/vWzJCn.png)
 
+其它我没提到的东西都保持默认即可，然后点击`Deploy`，然后等待部署状态变成`Healthy`，状态可能会在一分钟左右变成`Unhealthy`，实际上这个时候已经部署好了，只是 koyeb 健康检测的频率比较低，没有及时更新状态而已：
 
+[![koyeb03.png](https://s1.ax1x.com/2022/08/29/vWz681.png)](https://s1.ax1x.com/2022/08/29/vWz681.png)
 
+**严格意义上来说，到这里，部署就已经大功告成了。如果你想手动触发脚本执行，测试部署是否成功，那么可以做如下操作，否则，你可以关掉本页面，去喝咖啡了。**
 
-然后根据页面里的提示填写配置项，注意自定义 FF_TOKEN 的值并记下来，后续配置任务调用的时候会用到，部署成功后，点击 View
+点击下方的应用地址，跳到工具管理画面：
 
-![heroku02.png](https://s3.bmp.ovh/imgs/2022/08/20/c0a80e253ede7edd.png)
+[![koyeb04.png](https://s1.ax1x.com/2022/08/29/vWz4Ve.png)](https://s1.ax1x.com/2022/08/29/vWz4Ve.png)
 
-你会来到这个页面，即你应用的首页。由于 *.herokuapp.com 域名在国内可能无法访问，这个需要你自己想办法，发个功，或者使用魔法，最终会看到如下页面
+**注意：如果 \*.koyeb.app 域名在国内无法访问，你可能需要发个功，或者施加魔法，这个需要你自己想办法解决。**
 
-![heroku06.png](https://s3.bmp.ovh/imgs/2022/08/21/5dc0d87ba2061043.png)
+[![koyeb05.png](https://s1.ax1x.com/2022/08/29/vWzI5d.png)](https://s1.ax1x.com/2022/08/29/vWzI5d.png)
 
-在这个页面输入你之前在 Heroku 配置的 FF_TOKEN 的值，然后点击送信，你就会来到如下画面
+在这个页面输入你之前在 Koyeb 配置的 FF_TOKEN 的值，然后点击送信，即可手动触发续期脚本执行，并且你就会来到如下画面
 
-![heroku01.png](https://s3.bmp.ovh/imgs/2022/08/20/78535adb20f1c71d.png)
+[![koyeb06.png](https://s1.ax1x.com/2022/08/29/vfSpPs.png)](https://s1.ax1x.com/2022/08/29/vfSpPs.png)
 
-看到这个画面，说明你已经触发了一次脚本执行，页面下方有实时的执行过程。记住，每次访问这个页面都会触发一次执行，故不要频繁访问。后续我们会让 uptimerobot 来定时访问这个画面，以触发续期任务执行。
+看到这个画面，说明你已经触发了一次脚本执行，页面下方有实时的执行过程。记住，每次访问这个页面都会触发一次执行，故不要频繁访问。
 
-参考页面中的使用说明，点击“复制地址”，下一步会用到。
+3、补充说明
 
-3、注册一个 uptimerobot 账户，用于任务触发
+由于 Koyeb 部署画面我只列举了几个常见的环境变量，更多变量的配置与修改，请如下图移步到对应位置操作
 
-右击在新标签页打开链接 [https://uptimerobot.com](https://uptimerobot.com/) ，前往 uptimerobot 注册一个账户，并登录。接着在主控台点击 **Add New Monitor** 添加新的监控任务，如何填写各项配置请参考下图，注意将 URL 地址替换成你上一步复制的地址
+[![koyeb07.png](https://s1.ax1x.com/2022/08/29/vfS9Gn.png)](https://s1.ax1x.com/2022/08/29/vfS9Gn.png)
 
-![heroku03.png](https://s3.bmp.ovh/imgs/2022/08/20/0db00946caee3fa7.png)
+> 如何升级到最新版本？
+> 
 
-由于每次请求我们的脚本地址都会触发脚本执行，故这里把请求间隔和超时时间都调整为最大。创建即可。
+只需要点击这里的`Redeploy`即可。喜欢这个镜像，可以前往 [https://hub.docker.com/r/luolongfei/freenom](https://hub.docker.com/r/luolongfei/freenom) 给个 star。
 
-4、补充说明
+[![koyeb08.png](https://s1.ax1x.com/2022/08/29/vfSC2q.png)](https://s1.ax1x.com/2022/08/29/vfSC2q.png)
 
-由于 Heroku 部署画面我只列举了几个常见的环境变量，更多变量的配置与修改，请如下图移步到对应位置操作
+我部署的站点
 
-![heroku04.png](https://s3.bmp.ovh/imgs/2022/08/20/989064b52bb7ccd3.png)
+[https://freenom-luolongfei.koyeb.app](https://freenom-luolongfei.koyeb.app)
 
-![heroku05.png](https://s3.bmp.ovh/imgs/2022/08/20/f85637a283d5e9eb.png)
-
-
-
-*关于部署到 Heroku 的文档完*
+*关于部署到 Koyeb 的文档完*
