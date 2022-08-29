@@ -28,7 +28,7 @@
 
 [![koyeb05.png](https://s1.ax1x.com/2022/08/29/vWzI5d.png)](https://s1.ax1x.com/2022/08/29/vWzI5d.png)
 
-在这个页面输入你之前在 Koyeb 配置的 FF_TOKEN 的值，然后点击送信，即可手动触发续期脚本执行，并且你就会来到如下画面
+在这个页面输入你之前在 Koyeb 配置的 FF_TOKEN 的值，然后点击送信，即可手动触发续期脚本执行，并且你会来到如下画面：
 
 [![koyeb06.png](https://s1.ax1x.com/2022/08/29/vfSpPs.png)](https://s1.ax1x.com/2022/08/29/vfSpPs.png)
 
