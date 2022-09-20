@@ -13,19 +13,19 @@
 
 5、部署完成后，点击`Variables`，然后点击`RAW Editor`，可以批量添加环境变量配置
 
-[![railway01.png](https://s1.ax1x.com/2022/05/15/O20VN8.png)](https://s1.ax1x.com/2022/05/15/O20VN8.png)
+![railway01.png](https://s3.bmp.ovh/imgs/2022/09/20/6ee36102a985bfe1.png)
 
 现在，可以将 [.env.example](https://github.com/luolongfei/freenom/blob/main/.env.example)
 文件里的所有内容复制到编辑框（或者只复制你需要修改的，未修改的项将保持默认），并将配置内容改为你自己的，然后点击`Update Variables`即可完成配置，配置变更后，Railway 会自动重建容器，等待容器重建完成
 
-[![railway02.png](https://s1.ax1x.com/2022/05/15/O200D1.png)](https://s1.ax1x.com/2022/05/15/O200D1.png)
+![railway02.png](https://s3.bmp.ovh/imgs/2022/09/20/478bd1e4c8bac2c5.png)
 
 注：如果你想自定义脚本的执行时间，可以在添加环境变量的时候，额外加一个名为`RUN_AT`的环境变量，值可以是北京时间（例如`11:24`）或者 cron 表达式，虽然不推荐自定义时间，还是提一嘴。
 
 6、容器重建完成后，可以在此处看到构建日志，如果日志里没有错误，则说明你成功了
 
-[![railway03.png](https://s1.ax1x.com/2022/05/15/O2rg8U.png)](https://s1.ax1x.com/2022/05/15/O2rg8U.png)
+![railway03.png](https://s3.bmp.ovh/imgs/2022/09/20/793c88f74441574f.png)
 
-[![railway04.png](https://s1.ax1x.com/2022/05/15/O2rq2D.png)](https://s1.ax1x.com/2022/05/15/O2rq2D.png)
+![railway04.png](https://s3.bmp.ovh/imgs/2022/09/20/c26f27da5cfdbacb.png)
 
 *关于部署到 Railway 的文档完*
