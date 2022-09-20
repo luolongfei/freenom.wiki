@@ -8,7 +8,7 @@
 
 5、发送`/newbot`给`@BotFather`，然后根据提示创建，创建完成后根据图示操作获取`token`
 
-[![I1gpFA.png](https://z3.ax1x.com/2021/11/07/I1gpFA.png)](https://imgtu.com/i/I1gpFA)
+![tg_bot_create.png](https://s3.bmp.ovh/imgs/2022/09/20/422053fb13e30d24.png)
 
 6、将`.env`文件中的`TELEGRAM_BOT_TOKEN`的值改为上一步获取的`token`值
 
